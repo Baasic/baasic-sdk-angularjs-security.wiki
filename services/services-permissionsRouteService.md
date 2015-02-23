@@ -1,0 +1,86 @@
+# baasicPermissionsRouteService
+
+
+
+
+
+* * *
+
+### baasicPermissionsRouteService.find() 
+
+Parses find route which can be expanded with additional options. Supported items are: - `section` - Name of the permission section.- `searchQuery` - A string referencing resource properties using the phrase or query search.   - `sort` - A string used to set the role property to sort the result collection by.
+
+
+**Example**:
+```js
+baasicPermissionsRouteService.find("sectionName").expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicPermissionsRouteService.getActions() 
+
+Parses getActions route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.   - `sort` - A string used to set the role property to sort the result collection by.
+
+
+**Example**:
+```js
+baasicPermissionsRouteService.getActions.expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicPermissionsRouteService.getRoles() 
+
+Parses getRoles route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.   - `sort` - A string used to set the role property to sort the result collection by.	- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.
+
+
+**Example**:
+```js
+baasicPermissionsRouteService.getRoles.expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicPermissionsRouteService.getUsers() 
+
+Parses getUsers route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.   - `sort` - A string used to set the role property to sort the result collection by.	- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.
+
+
+**Example**:
+```js
+baasicPermissionsRouteService.getRoles.expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicPermissionsRouteService.create() 
+
+Parses create permission route; this URI template doesn't expose any additional properties.
+
+
+**Example**:
+```js
+baasicPermissionsRouteService.create.expand({});               
+```
+
+
+### baasicPermissionsRouteService.tags.parse() 
+
+Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [github](https://github.com/Baasic/uritemplate-js) page.
+
+
+**Example**:
+```js
+uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+```
+
+
+
+* * *
+
+*(c) 2015 Mono-Software*
+
+**Author:** Mono-Software
+
+**License:** MIT 
+
+**Overview:** Permissions route service.
+
+

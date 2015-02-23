@@ -1,0 +1,186 @@
+# baasicPermissionsService
+
+
+
+
+
+* * *
+
+### baasicPermissionsService.find() 
+
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of access policies that match the specified search paramteres.
+
+
+**Example**:
+```js
+baasicPermissionsService.find("sectionName", {
+  search : "searchTerm"
+})
+.success(function (collection) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});    
+```
+
+
+### baasicPermissionsService.getActions() 
+
+Returns a promise that is resolved once the getActions action has been performed. Success response returns a list of access policies that match the specified search paramteres.
+
+
+**Example**:
+```js
+baasicPermissionsService.find({
+  pageNumber : 1,
+  pageSize : 10,
+  orderBy : "publishDate",
+  orderDirection : "desc",
+  search : "searchTerm"
+})
+.success(function (collection) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});    
+```
+
+
+### baasicPermissionsService.getPermissionSubjects() 
+
+Returns a promise that is resolved once the getPermissionSubjects action has been performed. Success response returns a list of matching user and role resources.
+
+
+**Example**:
+```js
+baasicPermissionsService.getPermissionSubjects({
+  orderBy : 'name',
+  orderDirection : 'asc',
+  search : 'searchTerm'
+})
+.success(function (collection) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+}); 
+```
+
+
+### baasicPermissionsService.create() 
+
+Returns a promise that is resolved once the create action has been performed.
+
+
+**Example**:
+```js
+// readAction and updateActions are resources previously fetched using getActions.
+baasicPermissionsService.create({
+  actions : [readAction, updateAction],
+  section : "Users",
+  userName : "userName"
+})
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicPermissionsService.remove() 
+
+Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed.
+
+
+**Example**:
+```js
+// Existing resource is a resource previously fetched using get action.				 
+baasicPermissionsService.remove(existingResource)
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});		
+```
+
+
+### baasicPermissionsService.createPermission() 
+
+Creates a new in-memory permission object.
+
+
+**Example**:
+```js
+// action collection are lookup items fetched using baasicLookupService.get action.
+var actionCollection;
+return baasicLookupService.get()
+.success(function (data) {
+  actionCollection = data;
+})
+.error(function (data, status, headers, config) {});
+// subjectItem is an item fetched using baasicPermissionsService.getPermissionSubjects action.
+baasicPermissionsService.createPermission("sectionName", actionCollection, subjectItem);
+```
+
+
+### baasicPermissionsService.findPermission() 
+
+Finds a permission in a given permission collection.
+
+
+**Example**:
+```js
+baasicPermissionsService.findPermission(permissionObj, permissionCollection);
+```
+
+
+### baasicPermissionsService.exists() 
+
+Checks if a permission object exists in a given permission collection.
+
+
+**Example**:
+```js
+baasicPermissionsService.exists(permissionObj, permissionCollection);
+```
+
+
+### baasicPermissionsService.togglePermission() 
+
+Returns a promise that is resolved once the togglePermission action has been completed. The action will internally either call a remove or create action based on given criteria.
+
+
+**Example**:
+```js
+baasicPermissionsService.togglePermission(permissionObj, action);
+```
+
+
+### baasicPermissionsService.getModulePermissions() 
+
+Fetches and returns and object containing all existing module permissions.
+
+
+**Example**:
+```js
+baasicPermissionsService.getModulePermissions("sectionName");
+```
+
+
+
+* * *
+
+*(c) 2015 Mono-Software*
+
+**Author:** Mono-Software
+
+**License:** MIT 
+
+**Overview:** Permissions service.
+
+

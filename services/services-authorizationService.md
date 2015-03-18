@@ -1,6 +1,6 @@
 # baasicAuthorizationService
 
-
+Baasic Authorization Service provides an easy way to consume Baasic application authorization features.
 
 
 
@@ -119,7 +119,4 @@ baasicLoginService.loadUserData()
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Authorization service.
-
 

@@ -1,7 +1,7 @@
 **Baasic Dynamic Resource Navigation**
 
+ * [Home](home)
  * [baasicSecurity.moduleDefinition](baasicSecurity.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * directives
 

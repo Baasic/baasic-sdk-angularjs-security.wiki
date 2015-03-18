@@ -1,6 +1,6 @@
 # baasicPermissionsService
 
-
+Baasic Permissions Service provides an easy way to consume Baasic application permissions features.
 
 
 
@@ -180,7 +180,4 @@ baasicPermissionsService.getModulePermissions("sectionName");
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Permissions service.
-
 

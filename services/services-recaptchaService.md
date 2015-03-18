@@ -1,6 +1,6 @@
 # baasicRecaptchaService
 
-
+`baasicRecaptchaService` provides an easy way to consume ReCapctcha features.
 
 
 
@@ -69,7 +69,4 @@ baasicRecaptchaService.destroy();
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Recaptcha service.
-
 

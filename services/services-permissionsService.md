@@ -6,6 +6,17 @@ Baasic Permissions Service provides an easy way to consume Baasic application pe
 
 * * *
 
+### baasicPermissionsService.routeService() 
+
+Provides direct access to `baasicPermissionsRouteService`.
+
+
+**Example**:
+```js
+baasicPermissionsService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicPermissionsService.find() 
 
 Returns a promise that is resolved once the find action has been performed. Success response returns a list of access policies that match the specified search paramteres.
@@ -35,8 +46,8 @@ Returns a promise that is resolved once the getActions action has been performed
 baasicPermissionsService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "publishDate",
-  orderDirection : "desc",
+  orderBy : "<publishDate>",
+  orderDirection : "<desc>",
   search : "<search-phrase>"
 })
 .success(function (collection) {
@@ -56,8 +67,8 @@ Returns a promise that is resolved once the getPermissionSubjects action has bee
 **Example**:
 ```js
 baasicPermissionsService.getPermissionSubjects({
-  orderBy : 'name',
-  orderDirection : 'asc',
+  orderBy : '<name>',
+  orderDirection : '<asc>',
   search : '<search-phrase>'
 })
 .success(function (collection) {
@@ -71,7 +82,7 @@ baasicPermissionsService.getPermissionSubjects({
 
 ### baasicPermissionsService.create() 
 
-Returns a promise that is resolved once the create action has been performed.
+Returns a promise that is resolved once the create action has been performed, this action creates a new permission resource.
 
 
 **Example**:
@@ -93,7 +104,11 @@ baasicPermissionsService.create({
 
 ### baasicPermissionsService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed.
+Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed. This function doesn't use `baasicPermissionsRouteService` for obtaining route templates, however `remove` route can be obtained from permission resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(permissionObject);
+var uri = params["model"].links('delete').href;
+```
 
 
 **Example**:
@@ -152,7 +167,7 @@ baasicPermissionsService.exists(permissionObj, permissionCollection);
 
 ### baasicPermissionsService.togglePermission() 
 
-Returns a promise that is resolved once the togglePermission action has been completed. The action will internally either call a remove or create action based on given criteria.
+Returns a promise that is resolved once the togglePermission action has been completed. The action will internally either call a `remove` or `create` action based on given criteria.
 
 
 **Example**:
@@ -175,9 +190,9 @@ baasicPermissionsService.getModulePermissions("<section-name>");
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

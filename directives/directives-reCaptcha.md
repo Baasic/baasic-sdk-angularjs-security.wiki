@@ -13,9 +13,9 @@ At a high level, directives are markers on a DOM element (such as an attribute, 
 
 
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 

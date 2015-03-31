@@ -13,8 +13,8 @@ Returns a promise that is resolved once the find action has been performed. Succ
 
 **Example**:
 ```js
-baasicPermissionsService.find("sectionName", {
-  search : "searchTerm"
+baasicPermissionsService.find("<section-name>", {
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -37,7 +37,7 @@ baasicPermissionsService.find({
   pageSize : 10,
   orderBy : "publishDate",
   orderDirection : "desc",
-  search : "searchTerm"
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -58,7 +58,7 @@ Returns a promise that is resolved once the getPermissionSubjects action has bee
 baasicPermissionsService.getPermissionSubjects({
   orderBy : 'name',
   orderDirection : 'asc',
-  search : 'searchTerm'
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -79,8 +79,8 @@ Returns a promise that is resolved once the create action has been performed.
 // readAction and updateActions are resources previously fetched using getActions.
 baasicPermissionsService.create({
   actions : [readAction, updateAction],
-  section : "Users",
-  userName : "userName"
+  section : "<section-name>",
+  userName : "<userName>"
 })
 .success(function (data) {
   // perform success action here
@@ -124,7 +124,7 @@ return baasicLookupService.get()
 })
 .error(function (data, status, headers, config) {});
 // subjectItem is an item fetched using baasicPermissionsService.getPermissionSubjects action.
-baasicPermissionsService.createPermission("sectionName", actionCollection, subjectItem);
+baasicPermissionsService.createPermission("<section-Name>", actionCollection, subjectItem);
 ```
 
 
@@ -168,7 +168,7 @@ Fetches and returns and object containing all existing module permissions.
 
 **Example**:
 ```js
-baasicPermissionsService.getModulePermissions("sectionName");
+baasicPermissionsService.getModulePermissions("<section-name>");
 ```
 
 

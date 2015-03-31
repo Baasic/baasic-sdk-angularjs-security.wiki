@@ -13,7 +13,7 @@ Parses find route which can be expanded with additional options. Supported items
 
 **Example**:
 ```js
-baasicPermissionsRouteService.find("sectionName").expand({searchQuery: "searchTerm"});               
+baasicPermissionsRouteService.find("sectionName").expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses getActions route which can be expanded with additional options. Supported
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getActions.expand({searchQuery: "searchTerm"});               
+baasicPermissionsRouteService.getActions.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -35,7 +35,7 @@ Parses getRoles route which can be expanded with additional options. Supported i
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getRoles.expand({searchQuery: "searchTerm"});               
+baasicPermissionsRouteService.getRoles.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -46,7 +46,7 @@ Parses getUsers route which can be expanded with additional options. Supported i
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getRoles.expand({searchQuery: "searchTerm"});               
+baasicPermissionsRouteService.getRoles.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -68,7 +68,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicPermissionsRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicPermissionsRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 

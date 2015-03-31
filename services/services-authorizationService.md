@@ -64,8 +64,8 @@ Stores access token information.
 **Example**:
 ```js
 baasicLoginService.login({
-  userName : "userName"
-  password : "password"
+  userName : "<username>"
+  password : "<password>"
   options : ['session', 'sliding']
 })
 .success(function (data) {

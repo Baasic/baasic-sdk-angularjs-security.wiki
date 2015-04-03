@@ -47,7 +47,7 @@ baasicPermissionsService.find({
   pageNumber : 1,
   pageSize : 10,
   orderBy : "<publishDate>",
-  orderDirection : "<desc>",
+  orderDirection : "<asc|desc>",
   search : "<search-phrase>"
 })
 .success(function (collection) {
@@ -68,7 +68,7 @@ Returns a promise that is resolved once the getPermissionSubjects action has bee
 ```js
 baasicPermissionsService.getPermissionSubjects({
   orderBy : '<name>',
-  orderDirection : '<asc>',
+  orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
 .success(function (collection) {
@@ -91,7 +91,7 @@ Returns a promise that is resolved once the create action has been performed, th
 baasicPermissionsService.create({
   actions : [readAction, updateAction],
   section : "<section-name>",
-  userName : "<userName>"
+  username : "<username>"
 })
 .success(function (data) {
   // perform success action here
@@ -106,7 +106,7 @@ baasicPermissionsService.create({
 
 Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed. This function doesn't use `baasicPermissionsRouteService` for obtaining route templates, however `remove` route can be obtained from permission resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(permissionObject);
+var params = baasicApiService.removeParams(permission);
 var uri = params["model"].links('delete').href;
 ```
 
@@ -114,7 +114,7 @@ var uri = params["model"].links('delete').href;
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicPermissionsService.remove(existingResource)
+baasicPermissionsService.remove(permission)
 .success(function (data) {
   // perform success action here
 })

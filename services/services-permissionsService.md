@@ -24,8 +24,8 @@ Returns a promise that is resolved once the find action has been performed. Succ
 
 **Example**:
 ```js
-baasicPermissionsService.find("<section-name>", {
-  search : "<search-phrase>"
+baasicPermissionsService.find('<section-name>', {
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -46,9 +46,9 @@ Returns a promise that is resolved once the getActions action has been performed
 baasicPermissionsService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "<publishDate>",
-  orderDirection : "<asc|desc>",
-  search : "<search-phrase>"
+  orderBy : '<publishDate>',
+  orderDirection : '<asc|desc>',
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -90,8 +90,8 @@ Returns a promise that is resolved once the create action has been performed, th
 // readAction and updateActions are resources previously fetched using getActions.
 baasicPermissionsService.create({
   actions : [readAction, updateAction],
-  section : "<section-name>",
-  username : "<username>"
+  section : '<section-name>',
+  username : '<username>'
 })
 .success(function (data) {
   // perform success action here
@@ -107,7 +107,7 @@ baasicPermissionsService.create({
 Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed. This function doesn't use `baasicPermissionsRouteService` for obtaining route templates, however `remove` route can be obtained from permission resource (HAL enabled) objects like this:
 ```
 var params = baasicApiService.removeParams(permission);
-var uri = params["model"].links('delete').href;
+var uri = params['model'].links('delete').href;
 ```
 
 
@@ -139,7 +139,7 @@ return baasicLookupService.get()
 })
 .error(function (data, status, headers, config) {});
 // subjectItem is an item fetched using baasicPermissionsService.getPermissionSubjects action.
-baasicPermissionsService.createPermission("<section-Name>", actionCollection, subjectItem);
+baasicPermissionsService.createPermission('<section-Name>', actionCollection, subjectItem);
 ```
 
 
@@ -183,12 +183,14 @@ Fetches and returns and object containing all existing module permissions.
 
 **Example**:
 ```js
-baasicPermissionsService.getModulePermissions("<section-name>");
+baasicPermissionsService.getModulePermissions('<section-name>');
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

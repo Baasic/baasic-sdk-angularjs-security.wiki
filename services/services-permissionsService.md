@@ -1,6 +1,6 @@
 # baasicPermissionsService
 
-Baasic Permissions Service provides an easy way to consume Baasic application permissions features.
+Baasic Permissions Service provides an easy way to consume Baasic application permissions features. In order to obtain a needed routes `baasicPermissionsService` uses `baasicPermissionsRouteService`.
 
 
 
@@ -24,6 +24,7 @@ Returns a promise that is resolved once the find action has been performed. Succ
 
 **Example**:
 ```js
+f
 baasicPermissionsService.find('<section-name>', {
   search : '<search-phrase>'
 })
@@ -104,7 +105,7 @@ baasicPermissionsService.create({
 
 ### baasicPermissionsService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed. This function doesn't use `baasicPermissionsRouteService` for obtaining route templates, however `remove` route can be obtained from permission resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed an access policy assigned to the specified role and section will be removed. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicPermissionsService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(permission);
 var uri = params['model'].links('delete').href;
@@ -190,7 +191,9 @@ baasicPermissionsService.getModulePermissions('<section-name>');
 
 * * *
 
-
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 

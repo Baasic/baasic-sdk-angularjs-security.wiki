@@ -1,6 +1,6 @@
 # baasicRecaptchaService
 
-`baasicRecaptchaService` provides an easy way to consume ReCapctcha features; for more information please visit [reCaptcha documentation](https://code.google.com/p/recaptcha/wiki/HowToSetUpRecaptcha).
+`baasicRecaptchaService` provides an easy way to consume ReCapctcha features. For more information please visit [reCaptcha documentation](https://code.google.com/p/recaptcha/wiki/HowToSetUpRecaptcha).
 
 
 
@@ -63,8 +63,6 @@ baasicRecaptchaService.destroy();
 
 
 * * *
-
-
 
 
 

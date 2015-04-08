@@ -180,8 +180,6 @@ baasicPermissionsService.togglePermission(permissionObj, action);
 
 Fetches and returns and object containing all existing module permissions.
 
-Deprecated: true
-
 
 **Example**:
 ```js
@@ -191,6 +189,10 @@ baasicPermissionsService.getModulePermissions('<section-name>');
 
 
 * * *
+
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 

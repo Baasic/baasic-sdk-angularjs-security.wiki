@@ -1,6 +1,6 @@
 # baasicAuthorizationService
 
-Baasic Authorization Service provides an easy way to consume Baasic application authorization features.
+Baasic Authorization Service provides an easy way to consume Baasic Application Authorization REST API end-points.
 
 
 

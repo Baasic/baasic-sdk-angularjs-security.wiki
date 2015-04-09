@@ -1,6 +1,6 @@
 # baasicRecaptchaService
 
-`baasicRecaptchaService` provides an easy way to consume ReCapctcha features. For more information please visit [reCaptcha documentation](https://code.google.com/p/recaptcha/wiki/HowToSetUpRecaptcha).
+`baasicRecaptchaService` provides an easy way to consume ReCapctcha REST API end-points. For more information please visit [reCaptcha documentation](https://code.google.com/p/recaptcha/wiki/HowToSetUpRecaptcha).
 
 
 
@@ -8,7 +8,7 @@
 
 ### baasicRecaptchaService.create() 
 
-Creates a new reCaptcha instance with provided options and injects a reCapcha DOM onto a given element.
+Creates a new reCaptcha instance with provided options and injects a reCaptcha DOM onto a given element.
 
 
 **Example**:
@@ -30,7 +30,7 @@ baasicRecaptchaService.challenge();
 
 ### baasicRecaptchaService.response() 
 
-Communicates with reCaptcha service and returns users response to a reCapcha challenge.
+Communicates with reCaptcha service and returns users response to a reCaptcha challenge.
 
 
 **Example**:
@@ -52,7 +52,7 @@ baasicRecaptchaService.reload();
 
 ### baasicRecaptchaService.destroy() 
 
-Communicates with reCaptcha service and unloads a reCapcha instance.
+Communicates with reCaptcha service and unloads a reCaptcha instance.
 
 
 **Example**:

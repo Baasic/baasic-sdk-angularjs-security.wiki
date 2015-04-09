@@ -1,21 +1,10 @@
 # baasicPermissionsService
 
-Baasic Permissions Service provides an easy way to consume Baasic application permissions features. In order to obtain a needed routes `baasicPermissionsService` uses `baasicPermissionsRouteService`.
+Baasic Permissions Service provides an easy way to consume Baasic Application Permissions REST API end-points. In order to obtain a needed routes `baasicPermissionsService` uses `baasicPermissionsRouteService`.
 
 
 
 * * *
-
-### baasicPermissionsService.routeService() 
-
-Provides direct access to `baasicPermissionsRouteService`.
-
-
-**Example**:
-```js
-baasicPermissionsService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicPermissionsService.find() 
 
@@ -46,7 +35,7 @@ Returns a promise that is resolved once the getActions action has been performed
 baasicPermissionsService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<publishDate>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -67,7 +56,7 @@ Returns a promise that is resolved once the getPermissionSubjects action has bee
 **Example**:
 ```js
 baasicPermissionsService.getPermissionSubjects({
-  orderBy : '<name>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -187,11 +176,22 @@ baasicPermissionsService.getModulePermissions('<section-name>');
 ```
 
 
+### baasicPermissionsService.routeService() 
+
+Provides direct access to `baasicPermissionsRouteService`.
+
+
+**Example**:
+```js
+baasicPermissionsService.routeService.get.expand(expandObject);
+```
+
+
 
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
  - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*

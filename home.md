@@ -1,15 +1,15 @@
 ## Security Module
 
-Baasic AngularJS Security services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+Baasic AngularJS Security services and their functions can be found bellow. For further details please check the [API documentation](../../baasic-rest-api/wiki)
 
 ### SDK Documentation
-* [Baasic Core SDK Documentation](../../../baasic-sdk-angularjs-core/wiki)
-* [Baasic Application Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
-* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
-* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
-* [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
-* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
-* [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
+* [Baasic Application Settings SDK Documentation](../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Articles SDK Documentation](../../baasic-sdk-angularjs-articles/wiki)
+* [Baasic Core SDK Documentation](../../baasic-sdk-angularjs-core/wiki)
+* [Baasic Dynamic Resource SDK Documentation](../../baasic-sdk-angularjs-dynamic-resource/wiki)
+* [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
+* [Baasic Membership SDK Documentation](../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Value Set SDK Documentation](../../baasic-sdk-angularjs-value-set/wiki)
 
 ### baasicAuthorizationService
 
@@ -25,6 +25,6 @@ For more information please visit [permissionsService](services-permissionsServi
 
 ### baasicRecaptchaService
 
-Baasic Recaptcha Service provides an easy way to consume Baasic application recaptcha features.
+Baasic Recaptcha Service provides an easy way to consume Baasic application reCaptcha features.
 
 For more information please visit [recaptchaService](services-recaptchaService) documentation.

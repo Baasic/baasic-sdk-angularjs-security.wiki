@@ -8,7 +8,7 @@ Baasic Authorization Service provides an easy way to consume Baasic Application 
 
 ### baasicAuthorizationService.getUser() 
 
-Gets user the currently logged in user.
+Gets the currently logged in user.
 
 
 **Example**:
@@ -116,9 +116,9 @@ baasicLoginService.loadUserData()
 
 
 
+*(c) 2015 Mono*
 
+**Author:** Mono
 
-
-
-
+**License:** MIT 
 

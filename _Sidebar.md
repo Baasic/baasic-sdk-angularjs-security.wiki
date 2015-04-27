@@ -1,6 +1,7 @@
 **Baasic Dynamic Resource Navigation**
 
  * [Home](home)
+ * [_Footer](_Footer)
  * [baasicSecurity.moduleDefinition](baasicSecurity.moduleDefinition)
 
 * directives

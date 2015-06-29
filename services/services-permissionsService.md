@@ -80,7 +80,7 @@ Returns a promise that is resolved once the create action has been performed; th
 baasicPermissionsService.create({
   actions : [readAction, updateAction],
   section : '<section-name>',
-  username : '<username>'
+  userName : '<userName>'
 })
 .success(function (data) {
   // perform success action here

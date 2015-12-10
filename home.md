@@ -9,6 +9,7 @@ Baasic AngularJS Security services and their functions can be found bellow. For 
 * [Baasic Dynamic Resource SDK Documentation](../../baasic-sdk-angularjs-dynamic-resource/wiki)
 * [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
 * [Baasic Membership SDK Documentation](../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic User Profile SDK Documentation](../../baasic-sdk-angularjs-user-profile/wiki)
 * [Baasic Value Set SDK Documentation](../../baasic-sdk-angularjs-value-set/wiki)
 
 ### baasicAuthorizationService

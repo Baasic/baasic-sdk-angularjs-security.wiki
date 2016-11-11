@@ -101,13 +101,7 @@ Checks if current user has permissions to perform a certain action. To optimize 
 
 **Example**:
 ```js
-baasicLoginService.loadUserData()
-.success(function (data) {
-  baasicAuthorizationService.resetPermissions();
-  baasicAuthorizationService.updateUser(data);
-})
-.error(function (data) {})
-.finally (function () {});				
+baasicAuthorizationService.hasPermission("<baasic-Section>.<action>");				
 ```
 
 

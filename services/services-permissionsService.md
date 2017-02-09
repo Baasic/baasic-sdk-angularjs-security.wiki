@@ -1,6 +1,6 @@
 # baasicPermissionsService
 
-Baasic Permissions Service provides an easy way to consume Baasic Application Permissions REST API end-points. In order to obtain needed routes `baasicPermissionsService` uses `baasicPermissionsRouteService`.
+Baasic Permissions Service provides an easy way to consume Baasic Application Permissions REST API end-points. In order to obtain a needed routes `baasicPermissionsService` uses `baasicPermissionsRouteService`.
 
 
 
@@ -80,7 +80,7 @@ Returns a promise that is resolved once the create action has been performed; th
 baasicPermissionsService.create({
   actions : [readAction, updateAction],
   section : '<section-name>',
-  userName : '<userName>'
+  username : '<username>'
 })
 .success(function (data) {
   // perform success action here
@@ -191,12 +191,12 @@ baasicPermissionsService.routeService.get.expand(expandObject);
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
+ - Refer to the [Baasic REST API](http://dev.baasic.com/api/reference/home) for detailed information about available Baasic REST API end-points.
  - All end-point objects are transformed by the associated route service.
 
+*(c) 2017 Mono Ltd*
 
+**Author:** Mono Ltd
 
-
-
-
+**License:** MIT 
 

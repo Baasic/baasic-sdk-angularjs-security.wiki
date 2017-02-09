@@ -8,7 +8,7 @@ Baasic Authorization Service provides an easy way to consume Baasic Application 
 
 ### baasicAuthorizationService.getUser() 
 
-Gets user the currently logged in user.
+Gets the currently logged in user.
 
 
 **Example**:
@@ -101,13 +101,7 @@ Checks if current user has permissions to perform a certain action. To optimize 
 
 **Example**:
 ```js
-baasicLoginService.loadUserData()
-.success(function (data) {
-  baasicAuthorizationService.resetPermissions();
-  baasicAuthorizationService.updateUser(data);
-})
-.error(function (data) {})
-.finally (function () {});				
+baasicAuthorizationService.hasPermission("<baasic-Section>.<action>");				
 ```
 
 

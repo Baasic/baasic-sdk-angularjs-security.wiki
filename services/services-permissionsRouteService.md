@@ -1,6 +1,6 @@
 # baasicPermissionsRouteService
 
-Baasic Permissions Route Service provides Baasic route templates which can be expanded to Baasic REST URIs. Various services can use Baasic Permissions Route Service to obtain a needed routes while other routes will be obtained through HAL. By convention, all route services use the same function names as their corresponding services.
+Baasic Permissions Route Service provides Baasic route templates which can be expanded to Baasic REST URIs. Various services can use Baasic Permissions Route Service to obtain needed routes while other routes will be obtained through HAL. By convention, all route services use the same function names as their corresponding services.
 
 
 
@@ -13,7 +13,11 @@ Parses find route which can be expanded with additional options. Supported items
 
 **Example**:
 ```js
-baasicPermissionsRouteService.find('sectionName').expand({searchQuery: '<search-phrase>'});               
+baasicPermissionsRouteService.find(
+	'sectionName'
+).expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -24,7 +28,9 @@ Parses getActions route which can be expanded with additional options. Supported
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getActions.expand({searchQuery: '<search-phrase>'});               
+baasicPermissionsRouteService.getActions.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -35,7 +41,9 @@ Parses getRoles route which can be expanded with additional options. Supported i
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getRoles.expand({searchQuery: '<search-phrase>'});               
+baasicPermissionsRouteService.getRoles.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -46,7 +54,9 @@ Parses getUsers route which can be expanded with additional options. Supported i
 
 **Example**:
 ```js
-baasicPermissionsRouteService.getRoles.expand({searchQuery: '<search-phrase>'});               
+baasicPermissionsRouteService.getRoles.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
@@ -68,7 +78,11 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicPermissionsRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicPermissionsRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 

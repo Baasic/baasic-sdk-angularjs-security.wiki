@@ -1,4 +1,4 @@
-**Baasic Dynamic Resource Navigation**
+**Baasic Security Navigation**
 
  * [Home](home)
  * [baasicSecurity.moduleDefinition](baasicSecurity.moduleDefinition)
